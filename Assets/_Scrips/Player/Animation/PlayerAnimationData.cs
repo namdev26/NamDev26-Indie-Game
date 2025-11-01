@@ -1,0 +1,29 @@
+public struct PlayerAnimationData
+{
+    public float LeanValue;
+    public float HeadLookX;
+    public float HeadLookY;
+    public float BodyLookX;
+    public float BodyLookY;
+    public bool IsStrafing;
+    public float InclineAngle;
+    public float MoveSpeed;
+    public GaitState CurrentGait;
+    public float StrafeDirectionX;
+    public float StrafeDirectionZ;
+    public float ForwardStrafe;
+    public float CameraRotationOffset;
+    public bool MovementInputHeld;
+    public bool MovementInputPressed;
+    public bool MovementInputTapped;
+    public float ShuffleDirectionX;
+    public float ShuffleDirectionZ;
+    public bool IsTurningInPlace;
+    public bool IsCrouching;
+    public float FallingDuration;
+    public bool IsGrounded;
+    public bool IsWalking;
+    public bool IsStopped;
+    public float LocomotionStartDirection;
+    public bool IsStarting;
+}
