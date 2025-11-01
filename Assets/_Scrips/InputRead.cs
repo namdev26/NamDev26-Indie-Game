@@ -8,10 +8,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Serialization;
 
-namespace Synty.AnimationBaseLocomotion.Samples.InputSystem
-{
     public class InputRead : MonoBehaviour, Controls.IPlayerActions
     {
         public Vector2 _mouseDelta;
@@ -166,4 +163,3 @@ namespace Synty.AnimationBaseLocomotion.Samples.InputSystem
             onSprintDeactivated?.Invoke();
         }
     }
-}

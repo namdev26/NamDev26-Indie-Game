@@ -7,8 +7,6 @@
 
 using UnityEngine;
 
-namespace Synty.AnimationBaseLocomotion.Samples
-{
     public class ObjectLockOn : MonoBehaviour
     {
         public Material _highlightMat;
@@ -79,4 +77,3 @@ namespace Synty.AnimationBaseLocomotion.Samples
             }
         }
     }
-}

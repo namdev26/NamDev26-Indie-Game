@@ -5,12 +5,10 @@
 //
 // Sample scripts are included only as examples and are not intended as production-ready.
 
-using Synty.AnimationBaseLocomotion.Samples.InputSystem;
 using UnityEngine;
 
-namespace Synty.AnimationBaseLocomotion.Samples
-{
-    public class SampleCameraController : MonoBehaviour
+
+    public class CameraController : MonoBehaviour
     {
         private const int _LAG_DELTA_TIME_ADJUSTMENT = 20;
 
@@ -211,4 +209,3 @@ namespace Synty.AnimationBaseLocomotion.Samples
             return _mainCamera.transform.eulerAngles.x;
         }
     }
-}
